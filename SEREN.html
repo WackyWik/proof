@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="converse.css">
+</head>
+<style>
+    .my-nav{
+        height: 4%;
+        padding: 2%;
+        display: flex;
+        justify-content: space-between;
+        position: fixed;
+        background-color: white;
+        width: 100%;
+        margin: 0px;
+    }
+
+    .links{
+        display: none;
+
+    }
+    .action-btn{
+        display: none;
+    }
+    .logo{
+        width: 250px;
+    }
+    .hero{
+        background-image: url(https://i0.wp.com/2minutetabletop.com/wp-content/uploads/2020/02/Arvyre-Continent-Map-23x16-Base-Map.jpg?ssl=1);
+        background-size: cover;
+        background-repeat: no-repeat;
+        font: 1.3em sans-serif;
+        text-align: center;
+        padding: 15%;
+    }
+    .boo{
+        font: 2em sans-serif;
+        color: rgb(149, 110, 59);
+        text-align: center;
+    }
+    .carding{
+        background-color: rgba(226, 191, 145, 0.734);
+        
+        display: flexbox;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15%;
+        
+    }
+    .card{
+        height: 40px;
+        background-color:rgba(182, 147, 104, 0.734);
+        padding: 25px;
+        border-radius: 10px;
+        margin-bottom: 15px;
+        text-align: center;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: larger;
+        
+    }
+    .footer{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 3%;
+        border-top: 2px solid burlywood;
+        margin-top: 50px;
+
+    }
+    .fi{
+        margin: 5%;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: rgb(174, 141, 98);
+    }
+     .tile{
+            font-size: x-large;
+            font-weight: 700;
+        }
+    @media (min-width:800px) {
+        .links{
+            display: inline;
+            
+        }
+        .action-btn{
+            display: block;
+            padding-left: 20px;
+            padding-right: 20px;
+            background-color: white;
+            font-weight: 600;
+        }
+        .menu{
+            display: none;
+        }
+        a{
+            margin-left: 50px;
+            text-decoration: none;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: larger;
+            color: black;
+        }
+        .carding{
+            display: flex;
+            justify-content: center;
+            padding: 3%;
+        }
+        .card{
+            margin-right: 5%;
+
+        }
+        .hero{
+            font-size: 2rem;
+        }
+        .fi{
+            width: 15%;
+           max-height:15% ;
+
+        }
+        .footer{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .tile{
+            font-size: x-large;
+            font-weight: 700;
+        }
+
+    }
+    /* for tablets & semiphones */
+    @media (min-width:700px) and (max-width:800px){
+        .carding{
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .card{
+            width: 30%;
+        }
+        .fi{
+            width: 30%;
+           max-height:15% ;
+
+        }
+        .footer{
+            display: flex;
+            flex-wrap: wrap;
+        }
+         .tile{
+            font-size: x-large;
+            font-weight: 700;
+        }
+    }
+    
+</style>
+<body>
+    <nav class="my-nav">
+        <img class="logo" src="https://cdn.prod.website-files.com/5c9b8c6494b20fa2ecee0be2/629c95614ba1c5bd4adb625a_Logo_SerenityInLeadership_Dark.svg" alt="">
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+        <button class="action-btn">GET IN TOUCH</button>
+        <aside class="menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-list"
+                viewBox="0 0 16 16">
+                <path fill-rule="evenodd"
+                    d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+            </svg>
+        </aside>
+    </nav>
+    <section class="hero">
+       <span class="boo">WELCOME</span> to the <span class="boo">HERO PAGE</span>of this Site
+    </section>
+    <div class="carding">
+        <section class="card">Home is that way</section>
+        <section class="card">About is near</section>
+        <section class="card">Services are bright as day</section>
+        <section class="card">Contact the dog but beware</section>
+    </div>
+    <footer class="footer">
+        <div id="tmf" class="fi">
+            <aside>
+                It's time for training and we're getting started- it's on, you know and we wanna see you whip and shout it- we rock, you roll.They say, go slow and everything just stands so stillwe say, go go! We're ready for the fight, we know the drill!
+            </aside>
+        </div>
+
+        <div class="fi">
+            <section class="tile">Stuff</section>
+            <aside>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Explicabo est culpa dicta, amet corrupti itaque perspiciatis placeat ad quis? Assumenda exercitationem aliquam animi aperiam odio, nesciunt hic eius a laborum?</aside>
+        </div>
+
+        <div class="fi">
+            <section class="tile">Shows</section>
+            <aside>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id voluptate voluptatem, sunt officiis commodi quibusdam beatae veritatis voluptates quia vel nobis eaque nostrum harum corporis dignissimos, ratione aut voluptatibus excepturi?</aside>
+                
+            
+        </div>
+
+        <div class="fi">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum tempora, mollitia molestias qui minus inventore esse quam laborum assumenda sint expedita repudiandae. Ut fugit facere voluptatum magnam enim beatae accusantium!
+        </div>
+    </footer>
+</body>
+</html>
