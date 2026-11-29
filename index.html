@@ -1,148 +1,169 @@
-
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
-        body{
-            margin: 0px;
-        }
-        .find{
-            height: 50px;
-            background-color:color-mix(in hsl shorter hue, darkblue 50%, black 100%)
-        }
-        .search{
-            font-family: Arial, Helvetica, sans-serif;
-            display: flex;
-            justify-content: end;
-            
-        }
-        a{
-        text-decoration: none;
-        color:lightslategrey;
-        font-size: large;
-        }
-        .in{
-            background-image: url(https://wallpaper-house.com/data/out/9/wallpaper2you_297243.jpg);
-            height: 500px;
-            background-size: cover;
-            background-repeat: no-repeat;
-            background-position: center;
-        
-        }
-        p{
-            color:slategrey;
-            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
-            font-size: larger;
-        }
-        h2{
-            font-family: Arial, Helvetica, sans-serif;
-            font-size:xx-large;
-            margin-top: 0px;
-            color:lightslategray;
-        }
-        .line{
-            color: cadetblue;
-            font-size: x-large;
-        }
-        .about{
-            font-size: large;
-            font-family: Arial, Helvetica, sans-serif;
-            margin-left: 15px;
-        }
-        .pat{
-            display: flex;
-            justify-content: flex-start;
-            align-items: center;
-        }
-        img{
-            width: 300px;
-            height: 350px;
-            border-radius: 10px;
-        }
-        .start{
-            font-size: larger;
-            font-family: Verdana, Geneva, Tahoma, sans-serif;
-            color:cadetblue;
-            margin: 15px;
-            border-left: 3px solid cadetblue;
-            padding-left: 5px;
-        }
-        .b{
-            
-        }
-        span{
-            display: inline;
-            margin: 10px;
-            background-color: gainsboro;
-            border: 1px solid darkgray;
-            padding: 10px;
-            border-radius: 10px;
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
-        }
-    </style>
 </head>
+<style>
+    body{
+        margin: 0%;
+    }
+    .nav{
+        height: auto;
+        background-color: darkslategrey;
+        color: whitesmoke;
+        padding:3% ;
+        margin-bottom: 0px;
+    }
+    .links{
+        margin-left: 30%;
+    }
+    .nava{
+        color: whitesmoke;
+        text-decoration: none;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size:0.8rem ;
+    }
+
+    .nav-title{
+        font-size: 1.4rem;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .hero{
+        height: 500;
+        background-image: url(https://www.pixelstalk.net/wp-content/uploads/image12/Free-download-dark-green-wallpaper-with-a-slight-gradient-effect.jpg);
+        background-size: cover;
+        background-position: center;
+        margin: 0%;
+        margin-top: -10px;
+        width: 100%;
+       
+    }
+    .title{
+        color: darkslategray;
+        font-weight: 500;
+        text-decoration: underline;
+        margin: 3%;
+        font-size: 1.4rem;
+    }
+    .inside{
+        color: darkslategray;
+        font-size: 17px;
+    }
+    .card{
+        border:1px solid darkslategrey;
+        color: darkslategrey;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        border-radius: 20px;
+        margin: 3%;
+    }
+    .footer{
+        background-color:darkslategray;
+        color:whitesmoke;
+        padding: 5%;
+        margin: 0%;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        
+    }
+    .footer-btn{
+        background-color: darkslategrey;
+        color: whitesmoke;
+        border: 2px solid whitesmoke;
+        border-radius: 20px;
+        padding: 2%;
+        padding-left: 5%;
+        padding-right: 5%;
+        
+        margin-left: 3%;
+        margin: 4%;
+
+    }
+    .mail{
+        text-decoration: none;
+        color: whitesmoke;
+    }
+</style>
 <body>
-    
-    <nav class="find">
-        <a href="#"> My portfolio </a>
-        <div class="search">
-        <a href="#skills">Skills </a>
-        <a href="#">About </a>
-        <a href="#">Projects </a>
-        <a href="#">Contact me </a>
-        <a href="#">My Hobbies </a>
+    <nav class="nav">
+        <section class="nav-title"> My Portfolio</section>
+        <div class="links">
+        <a href="#about" class="nava">ABOUT</a>
+        <a href="#skills" class="nava">SKILLS</a>
+        <a href="#projects" class="nava">PROJECTS</a>
+        <a href="#contact" class="nava">CONTACT US</a>
         </div>
     </nav>
-    <section class="in">
-      <h2>My portfolio </h2>  
-      <p> My name is Olajide Oluwaferanmi ... This is my portfolio !</p>
-    </section>
-    
-    <div class="start">About Me </div>
-    <aside class="pat">
-      <img src="https://i.pinimg.com/736x/d1/fc/cd/d1fccd87ae55fca65d744bf1bed9d535.jpg">
-      <div class="about">
-        My name is Olajide Oluwaferanmi a young aspiring businesswoman and css and html developer.
-    </div>
-    </aside>
-    <section class="start" id="skills">
-        My Skills 
 
+    <section class="hero">
+        <h1 class="htext"></h1>
     </section>
-    <div class="b">
-    <span>
-        HTML
-    </span>
-    <span>
-        CSS
-    </span>
-    <span>
-        Cooking 
-    </span>
-    <span>
-        Geography 
-    </span>
-    <span>
-        Technical Drawing
-    </span>
+
+    <div class="container-fluid">
+        
+    
+
+    <div id="about">
+        <section class="title">ABOUT US</section>
+        <aside class="inside">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia maiores ex nemo. Odio id quasi voluptas distinctio asperiores quaerat vel explicabo animi pariatur laborum. Velit, nihil. Temporibus perferendis quibusdam culpa.
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus eaque itaque error sit veritatis beatae debitis id sapiente impedit, qui temporibus architecto vitae atque dolorem delectus ea eos saepe quaerat.
+        </aside>
+    </div>
+
+    <div id="skills">
+        <section class="title">MY SKILLS</section>
+        <aside class="inside">
+            The below are the services that we can offer you:
+        </aside>
+        <div class="card"> 
+            <div class="card-body">
+                <h4 class="card-title"> Web-Development</h4>
+                <aside class="card-text">This is the building of a website or web application that runs in a user's browser .
+                This involves the creation of both the visible intaractive parts and the behind the scenes parts of the website that makes it tick.
+                </aside>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">Shoe Making (Palm Shoes specifically)</h4>
+                <aside class="card-text">This is the act of creating palm shoes from scratch using the necessary equipment. 
+                    Just send in your specific shoe size and prefered style and it would be made.
+                </aside>
+            </div>
+        </div>
+
+         <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">Knitting</h4>
+                <aside class="card-text">This is the act of creating clothes using yarn and knitting pins by moving the knitting pins in certain patterns to lock the yarn in place.
+                </aside>
+            </div>
+        </div>
+    </div>
+
+    <div id="projects">
+
+    </div>
+
+    
 </div>
-<div class="start"> My Hobbies </div>
-<ul>
-    <li> Reading books </li>
-    <li> Watching Movies and anime </li>
-    <li> Playing with LEGO Sets and watching LEGO Cartoons </li>
-    <li> Feeding Chickens </li>
-    <li> Practicing HTML projects </li>
-    <li> Attempting to write fictional books on Wattpad</li>
-</ul>
-<div class="start">Projects </div>
-<ul>
-    <li><a href="card.html">Card project</a></li>
-    <li><a href="Jumia.html"> Product display projects </a></li>
-    <li><a href="registrationform.html">RubyB&M registration form project </a></li>
-    <li><a href=""></a></li>
-</ul>
+
+    <div id="contact">
+        <footer  class="footer">
+            <aside class="footer-text">So you've read the stuff on this website ,and probably considered some of this . Now it's time for you to reach out to express your opinion ,or purchase some of our services 
+
+            </aside>
+
+            <button class="footer-btn">
+                <a href="mailto:cheesbelongsontrees@gmail.com" class="mail">CONTACT US VAI EMAIL</a>
+            </button>
+            <button class="footer-btn">
+                <a href="" class="mail">CONTACT US VAI WHATSAPP</a>
+            </button>
+        </footer>
+    </div>
 </body>
 </html>
