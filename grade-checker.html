@@ -1,0 +1,60 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<style>
+    .mycard{
+        width: 450px;
+        height: auto;
+        border: 1px solid orangered;
+        color: orangered;
+        background-color: antiquewhite;
+        margin: 5%;
+        padding: 5%;
+        border-radius: 20px;
+    }
+    input{
+        border-radius: 5px;
+        border: 1px solid orangered;
+    }
+</style>
+<body>
+    <div class="card mycard">
+        <h3 class="card-title">A GRADE CHECKER</h3>
+        <input type="number" placeholder="SCORE">
+        <p class="card text"></p>
+        <button class="btn bg-danger mybtn ">SUBMIT</button>
+    </div>
+    <script>
+         let input = document.querySelector('input');
+         let h3 = document.querySelector('h3');
+         let button = document.querySelector('.btn');
+
+         button.onclick = function () {
+            let grade = input.value;
+            let response = h3.textContent;
+
+            if (grade <=20) {
+                h3.textContent= 'You failed and got deepfried'
+            }
+            else if (grade <=50) {
+                h3.textContent="You didn't fail too badly but you did'nt pass either."
+            }
+            else if (grade>50 && grade<60) {
+                h3.textContent="You got a C"
+            }
+            else if (grade>60 && grade<80){
+                h3.textContent="you got a B"
+
+            }
+           else if (grade>=80){
+            h3.textContent="YES YOU GOT AN A"
+           }
+         }
+    </script>
+</body>
+</html>
